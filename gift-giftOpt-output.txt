@@ -1,0 +1,530 @@
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintextt" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintextt"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+eb4e5f2f8f76a97ad5f3735eb514dbc9
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.8660 / 128
+  Avalanche Percentage : 50.68%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 1000
+  Average Changed Bits : 63.2300 / 128
+  Avalanche Percentage : 49.40%
+
+Average Encryption Time per Block: 0.00000170 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+eb4e5f2f8f76a97ad5f3735eb514dbc9
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.8660 / 128
+  Avalanche Percentage : 50.68%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 1000
+  Average Changed Bits : 63.2300 / 128
+  Avalanche Percentage : 49.40%
+
+Average Encryption Time per Block: 0.00000074 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintextt" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintextt"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+eb4e5f2f8f76a97ad5f3735eb514dbc9
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.7790 / 128
+  Avalanche Percentage : 50.61%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 1000
+  Average Changed Bits : 63.1860 / 128
+  Avalanche Percentage : 49.36%
+
+Average Encryption Time per Block: 0.00000208 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+eb4e5f2f8f76a97ad5f3735eb514dbc9
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.7790 / 128
+  Avalanche Percentage : 50.61%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 1000
+  Average Changed Bits : 63.1860 / 128
+  Avalanche Percentage : 49.36%
+
+Average Encryption Time per Block: 0.00000074 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintextt" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintextt"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+eb4e5f2f8f76a97ad5f3735eb514dbc9
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.9140 / 128
+  Avalanche Percentage : 50.71%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 1000
+  Average Changed Bits : 62.9810 / 128
+  Avalanche Percentage : 49.20%
+
+Average Encryption Time per Block: 0.00000169 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+eb4e5f2f8f76a97ad5f3735eb514dbc9
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.9140 / 128
+  Avalanche Percentage : 50.71%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 1000
+  Average Changed Bits : 62.9810 / 128
+  Avalanche Percentage : 49.20%
+
+Average Encryption Time per Block: 0.00000071 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintexttplain" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintexttplain"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+b5f4d7f24639b6d1ca9aa9510f358387
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.2470 / 128
+  Avalanche Percentage : 50.19%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 1000
+  Average Changed Bits : 64.5890 / 128
+  Avalanche Percentage : 50.46%
+
+Average Encryption Time per Block: 0.00000170 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+b5f4d7f24639b6d1ca9aa9510f358387
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.2470 / 128
+  Avalanche Percentage : 50.19%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 1000
+  Average Changed Bits : 64.5890 / 128
+  Avalanche Percentage : 50.46%
+
+Average Encryption Time per Block: 0.00000074 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintexttplain" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintexttplain"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+b5f4d7f24639b6d1ca9aa9510f358387
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 63.9710 / 128
+  Avalanche Percentage : 49.98%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 1000
+  Average Changed Bits : 64.2900 / 128
+  Avalanche Percentage : 50.23%
+
+Average Encryption Time per Block: 0.00000175 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+b5f4d7f24639b6d1ca9aa9510f358387
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 63.9230 / 128
+  Avalanche Percentage : 49.94%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 1000
+  Average Changed Bits : 64.5690 / 128
+  Avalanche Percentage : 50.44%
+
+Average Encryption Time per Block: 0.00000074 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintexttplain" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintexttplain"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+b5f4d7f24639b6d1ca9aa9510f358387
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.2930 / 128
+  Avalanche Percentage : 50.23%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 1000
+  Average Changed Bits : 63.9890 / 128
+  Avalanche Percentage : 49.99%
+
+Average Encryption Time per Block: 0.00000174 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+b5f4d7f24639b6d1ca9aa9510f358387
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.3920 / 128
+  Avalanche Percentage : 50.31%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 1000
+  Average Changed Bits : 65.0040 / 128
+  Avalanche Percentage : 50.78%
+
+Average Encryption Time per Block: 0.00000075 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintexttplaintextt" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintexttplaintextt"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+7997a3daeb0d085e76865c7f0e30a0d9
+3af2fa6ec4704be115cfd4218b8527c6
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.1900 / 128
+  Avalanche Percentage : 50.15%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 64.5375 / 128
+  Avalanche Percentage : 50.42%
+
+Average Encryption Time per Block: 0.00000176 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+7997a3daeb0d085e76865c7f0e30a0d9
+3af2fa6ec4704be115cfd4218b8527c6
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 63.8965 / 128
+  Avalanche Percentage : 49.92%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 64.4915 / 128
+  Avalanche Percentage : 50.38%
+
+Average Encryption Time per Block: 0.00000074 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintexttplaintextt" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintexttplaintextt"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+7997a3daeb0d085e76865c7f0e30a0d9
+3af2fa6ec4704be115cfd4218b8527c6
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.3150 / 128
+  Avalanche Percentage : 50.25%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 64.3785 / 128
+  Avalanche Percentage : 50.30%
+
+Average Encryption Time per Block: 0.00000172 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+7997a3daeb0d085e76865c7f0e30a0d9
+3af2fa6ec4704be115cfd4218b8527c6
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.2705 / 128
+  Avalanche Percentage : 50.21%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 64.3470 / 128
+  Avalanche Percentage : 50.27%
+
+Average Encryption Time per Block: 0.00000076 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintexttplaintextt" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintexttplaintextt"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+7997a3daeb0d085e76865c7f0e30a0d9
+3af2fa6ec4704be115cfd4218b8527c6
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.2790 / 128
+  Avalanche Percentage : 50.22%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 64.5895 / 128
+  Avalanche Percentage : 50.46%
+
+Average Encryption Time per Block: 0.00000172 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+7997a3daeb0d085e76865c7f0e30a0d9
+3af2fa6ec4704be115cfd4218b8527c6
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.2790 / 128
+  Avalanche Percentage : 50.22%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 64.5895 / 128
+  Avalanche Percentage : 50.46%
+
+Average Encryption Time per Block: 0.00000071 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintexttplaintexttplain" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintexttplaintexttplain"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+7997a3daeb0d085e76865c7f0e30a0d9
+f645be4e52afc8a001cda04f74f89e88
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.6810 / 128
+  Avalanche Percentage : 50.53%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 64.5185 / 128
+  Avalanche Percentage : 50.41%
+
+Average Encryption Time per Block: 0.00000187 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+7997a3daeb0d085e76865c7f0e30a0d9
+f645be4e52afc8a001cda04f74f89e88
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.6810 / 128
+  Avalanche Percentage : 50.53%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 64.5185 / 128
+  Avalanche Percentage : 50.41%
+
+Average Encryption Time per Block: 0.00000073 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintexttplaintexttplain" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintexttplaintexttplain"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+7997a3daeb0d085e76865c7f0e30a0d9
+f645be4e52afc8a001cda04f74f89e88
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.5605 / 128
+  Avalanche Percentage : 50.44%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 64.9985 / 128
+  Avalanche Percentage : 50.78%
+
+Average Encryption Time per Block: 0.00000199 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+7997a3daeb0d085e76865c7f0e30a0d9
+f645be4e52afc8a001cda04f74f89e88
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.5605 / 128
+  Avalanche Percentage : 50.44%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 64.9985 / 128
+  Avalanche Percentage : 50.78%
+
+Average Encryption Time per Block: 0.00000072 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintexttplaintexttplain" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintexttplaintexttplain"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+7997a3daeb0d085e76865c7f0e30a0d9
+f645be4e52afc8a001cda04f74f89e88
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.8055 / 128
+  Avalanche Percentage : 50.63%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 64.9805 / 128
+  Avalanche Percentage : 50.77%
+
+Average Encryption Time per Block: 0.00000167 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+7997a3daeb0d085e76865c7f0e30a0d9
+f645be4e52afc8a001cda04f74f89e88
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.9270 / 128
+  Avalanche Percentage : 50.72%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 64.6635 / 128
+  Avalanche Percentage : 50.52%
+
+Average Encryption Time per Block: 0.00000070 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintexttplaintexttplaintextt" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintexttplaintexttplaintextt"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+7997a3daeb0d085e76865c7f0e30a0d9
+6f34368dfdb68081b8ae7c4036f64073
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.4600 / 128
+  Avalanche Percentage : 50.36%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 63.5955 / 128
+  Avalanche Percentage : 49.68%
+
+Average Encryption Time per Block: 0.00000173 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+7997a3daeb0d085e76865c7f0e30a0d9
+6f34368dfdb68081b8ae7c4036f64073
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.4600 / 128
+  Avalanche Percentage : 50.36%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 63.5955 / 128
+  Avalanche Percentage : 49.68%
+
+Average Encryption Time per Block: 0.00000076 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintexttplaintexttplaintextt" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintexttplaintexttplaintextt"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+7997a3daeb0d085e76865c7f0e30a0d9
+6f34368dfdb68081b8ae7c4036f64073
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.4660 / 128
+  Avalanche Percentage : 50.36%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 63.7245 / 128
+  Avalanche Percentage : 49.78%
+
+Average Encryption Time per Block: 0.00000187 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+7997a3daeb0d085e76865c7f0e30a0d9
+6f34368dfdb68081b8ae7c4036f64073
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.3215 / 128
+  Avalanche Percentage : 50.25%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 63.6905 / 128
+  Avalanche Percentage : 49.76%
+
+Average Encryption Time per Block: 0.00000071 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$ echo "===BEFORE===" && ./gift <<<"plaintexttplaintexttplaintextt" && echo "" && echo "===AFTER===" && ./gift_opt <<< "plaintexttplaintexttplaintextt"
+===BEFORE===
+Enter any plaintext:
+Ciphertext Blocks:
+7997a3daeb0d085e76865c7f0e30a0d9
+6f34368dfdb68081b8ae7c4036f64073
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.3875 / 128
+  Avalanche Percentage : 50.30%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 63.9070 / 128
+  Avalanche Percentage : 49.93%
+
+Average Encryption Time per Block: 0.00000184 seconds
+
+===AFTER===
+Enter any plaintext:
+Ciphertext Blocks v3:
+7997a3daeb0d085e76865c7f0e30a0d9
+6f34368dfdb68081b8ae7c4036f64073
+
+Plaintext Avalanche Effect (Diffusion):
+  Average Changed Bits : 64.5180 / 128
+  Avalanche Percentage : 50.40%
+
+Key Avalanche Effect (Confusion):
+  Total Trials         : 2000
+  Average Changed Bits : 63.8235 / 128
+  Avalanche Percentage : 49.86%
+
+Average Encryption Time per Block: 0.00000071 seconds
+
+asus@DESKTOP-5BL4A5T UCRT64 /c/Users/asus/Desktop/present-master/present-master/src
+$
